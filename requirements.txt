@@ -1,0 +1,10 @@
+# Tensorflow
+tensorflow>=2.15.0
+keras-cv>=0.8.0
+
+# Image and Video Processing
+opencv-python>=4.8.0
+numpy>=1.23.5
+
+# Data Analysis and Evaluation
+scikit-learn>=1.3.0

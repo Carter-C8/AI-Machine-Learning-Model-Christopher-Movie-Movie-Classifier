@@ -1,0 +1,66 @@
+*******************************************************************************
+* PROJECT: Christopher Nolan Movie Classifier
+* 12/18/25
+* README
+******************************************************************************/
+
+Authors:
+---------------
+Carter Ng-Yu
+
+
+Instructions/Set-Up: 
+-----------------------------------------------------------------
+SET-UP: The necessary libraries for this project are in the requirements.txt 
+file. To run this project, first set-up the necessary libraries.
+
+1. Create a virtual environment
+2. Install libraries
+pip install --upgrade pip
+pip install -r requirements.txt
+3. Run main
+python main.py
+
+INSTRUCTIONS: This project comes with both a trainer and a predicter module.
+This project does not include the dataset that it was trained on, meaning that
+only the predicter module can be run. The trainer code was included to show
+how the model was trained, but not meant to be ran.
+
+TO RUN CODE:
+1. Run main
+python main.py
+2. Give command to predict 
+input '1'
+3. Provide file path to video to predict
+EX: "testFiles/Oppenheimer/OppenheimerTrailer.mp4
+4. Wait as the model classifies your video file and prints its prediction
+
+
+Implementation Details: 
+-----------------------------------------------------------------
+This AI Machine Learning Model can be used to classify video clips of 4 of my
+favorite Christopher Nolan movies. The model takes in video clips and prints its
+prediction.
+
+The model was trained using a training and validation set. Training sets consist
+of 500-900 frames from each movie, allowing the model to have a variety of
+images and scenes to learn from. Each validation set has around 150-200 frames
+to allow the model to evaluate its performance and fine-tune it's predictions.
+
+There is data augmentation on the frames to prevent the model from overfitting
+to the data. This allows the model to not memorize the small dataset and instead
+try and learn and generalize to the actual movies.
+
+This model ended its training with ~70.5 percent accuracy and ~60 percent
+validation accuracy. The loss was ~0.9 and the validation loss was ~1.05.
+
+
+Challenges: 
+-----------------------------------------------------------------
+With such a small dataset, this model suffered from overfitting. This meant that
+the model was memorizing the training data instead of actually learning. To
+prevent this, I increased the dataset and added data augmentation, but there are
+still improvements that can be made. The model is not perfect and will sometimes
+guess the wrong movie, but I strive to continue to find ways to improve it and
+I am happy with the project and its ability.
+
